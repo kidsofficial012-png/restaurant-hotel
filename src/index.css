@@ -1,0 +1,13 @@
+@import "tailwindcss";
+:root{--bg:#f8f5ec;--card:#fffdf7;--ink:#22201d;--line:#ddd3bd;--gold:#8a6a1f;color-scheme:light}
+:root[data-theme=dark]{--bg:#1b1a18;--card:#26241f;--ink:#f3eee0;--line:#45402f;--gold:#d4af5a;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+h1,h2{font-family:"Playfair Display",Georgia,serif;color:var(--gold)}
+h1{font-size:2.5rem}h2{font-size:1.5rem;margin-bottom:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.25rem}
+.field{display:block;width:100%;margin:.25rem 0 .9rem;padding:.65rem;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.btn{border:1px solid var(--gold);color:var(--gold);padding:.55rem 1.1rem;border-radius:4px;cursor:pointer}
+.btn:disabled{opacity:.5}
+#receipt{display:none}
+@media print{body{background:#fff}#root{display:none}#receipt{display:block;color:#000;font:12px monospace}#receipt h3{font-size:16px}}
+[lang=ur] body,[lang=ur] h1,[lang=ur] h2{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1}
